@@ -6,7 +6,7 @@
 
 - 🔭 I build GTM systems — account-research "brains," multi-agent outbound prospecting pipelines, and inbound engines that turn site traffic into qualified pipeline
 - 🌱 Currently a GTM Engineer School capstone fellow, shipping an inbound engine on HubSpot + Clay + Claude for a real client
-- 📫 How to reach me **Kemismithy@gmail.com**
+- 📫 How to reach me **smith@smithekemini.site**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
